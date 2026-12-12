@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <link rel="stylesheet" href="css.css">
+  <meta charset="UTF-8">
+  <title>Лабораторная работа 7</title>
+</head>
+<body>
+  <header class="navigation">
+    <div class="navigation_div">
+        <nav class="nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="#main">Кто я?</a></li>
+          <li><a href="#obomne">Обо мне</a></li>
+          <li><a href="#portfolio">Портфоли́о</a></li>
+          <li><a href="#gallery">галерея</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+        </nav>
+
+      
+  <section id="main">
+    <h2>Кто я?</h2>
+    <p class="whoru">• Дмитрий Соколов, FPGA-разработчик. Пишу код на Verilog и SystemVerilog, делаю тайминг-анализ, работаю с Ethernet и PCIe, отлаживаю прошивки на платах с логическим анализатором и осциллографом. Понимаю цифровую схемотехнику и архитектуру вычислительных блоков.</p>
+  </section>
+  
+  <section id="obomne">
+    <h2>Обо мне</h2>
+    <p class="about">• Сдержанный, спокойный и упрямо трудолюбивый. Не трачу слова зря, сохраняю хладнокровие при сложных задачах и методично дожимаю баги таймингов. Ценю порядок, тихую работу и предсказуемый результат без суеты.</p>
+    </section>
+
+  <section id="portfolio">
+    <h2>Портфоли́о</h2>
+    <p class="portfolio">• Делал DSP-модули и контроллеры для команд в РФ и за рубежом на аутсорсе. В реальности аутсорс в FPGA бывает, но чаще в виде отдельных IP-блоков и консалтинга: из-за NDA, закрытых схем и дорогого стендового железа основу обычно ведут внутри.</p>
+    </section>
+
+  <section id="feedback">
+    <h2>Обратная связь</h2>
+    <form class="form-example">
+      <div class="form-example">
+        <label for="name">Как к вам обращаться?</label>
+        <input type="text"/>
+        <label for="name">Ваш адрес электронной почты (example@mail.ru)</label>
+        <input type="text" pattern=".*@.*\..*" title="Неверная форма ввода электронной почты" required/>
+        <label for="name">Сообщение</label>
+        <input type="text"/>
+
+        <input type="submit" value="Отправить" />
+      </div>
+    
+  </section>
+
+  <section id="gallery">
+    <h2>Галерея с картинками</h2>
+    <div class="container">
+        <div class="item"> 
+          <h2>JPG</h2>
+          <img src="ieee_standart.jpg" alt="Моё фото" width="200"> 
+        </div>
+        <div class="item"> 
+          <h2>SVG</h2>
+          <img src="PCI_Express.svg.webp" alt="Моё фото" width="200"> 
+        </div>
+        <div class="item"> 
+          <h2>JPG</h2>
+          <img src="fpga.jpg" alt="Моё фото" width="200"> 
+        </div>
+      </div>
+  </section>
+
+  <footer>
+    <div class="containerfooter">
+      <p>© 2026 ГУАП лабораторка</p>
+    </div>
+    
+  </footer>
+
+  <script>
+  const btn = document.querySelector('.menu-btn');
+  const box = document.querySelector('.header__box');
+
+  btn.addEventListener('click', () => {
+    box.classList.toggle('is-active');
+  });
+</script>
+
+</body>
+</html>
