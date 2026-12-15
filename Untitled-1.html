@@ -7,21 +7,33 @@
 </head>
 <body>
   <header class="navigation">
-    <div class="navigation_div">
+    <div class="navigation">
         <nav class="nav" aria-label="Основная навигация">
         <ul>
-          <li><a href="#main">Кто я?</a></li>
-          <li><a href="#obomne">Обо мне</a></li>
-          <li><a href="#portfolio">Портфоли́о</a></li>
-          <li><a href="#gallery">галерея</a></li>
-          <li><a href="#contacts">Контакты</a></li>
+          <div class="navigation_div">
+            <div class="item"> 
+              <li><a href="#main">Кто я?</a></li> 
+            </div>
+            <div class="item"> 
+              <li><a href="#obomne">Обо мне</a></li>
+            </div>
+            <div class="item"> 
+              <li><a href="#portfolio">Портфоли́о</a></li>
+            </div>
+            <div class="item"> 
+              <li><a href="#gallery">Галерея</a></li>
+            </div>
+            <div class="item"> 
+              <li><a href="#commercial">Социальные сети</a></li> 
+            </div>
+          </div>       
         </ul>
         </nav>
 
       
   <section id="main">
     <h2>Кто я?</h2>
-    <p class="whoru">• Дмитрий Соколов, FPGA-разработчик. Пишу код на Verilog и SystemVerilog, делаю тайминг-анализ, работаю с Ethernet и PCIe, отлаживаю прошивки на платах с логическим анализатором и осциллографом. Понимаю цифровую схемотехнику и архитектуру вычислительных блоков.</p>
+    <p class="whoru">• Петров Глеб, FPGA-разработчик. Пишу код на Verilog и SystemVerilog, делаю тайминг-анализ, работаю с Ethernet и PCIe, отлаживаю прошивки на платах с логическим анализатором и осциллографом. Понимаю цифровую схемотехнику и архитектуру вычислительных блоков.</p>
   </section>
   
   <section id="obomne">
@@ -30,12 +42,14 @@
     </section>
 
   <section id="portfolio">
-    <h2>Портфоли́о</h2>
-    <p class="portfolio">• Делал DSP-модули и контроллеры для команд в РФ и за рубежом на аутсорсе. В реальности аутсорс в FPGA бывает, но чаще в виде отдельных IP-блоков и консалтинга: из-за NDA, закрытых схем и дорогого стендового железа основу обычно ведут внутри.</p>
+    <h2>Портфолиио</h2>
+    <p class="portfolio">Делал DSP-модули и контроллеры для команд в РФ и за рубежом на аутсорсе. В реальности аутсорс в FPGA бывает, но чаще в виде отдельных IP-блоков и консалтинга: из-за NDA, закрытых схем и дорогого стендового железа основу обычно ведут внутри.</p>
     </section>
 
   <section id="feedback">
     <h2>Обратная связь</h2>
+    <p>E-Mail: <a href="gleb210308@gmail.com"> gleb210308@gmail.com </a> </p>
+    <p>Номер телефона(звонить): <a href="+7(913) 719-12-11">  +7(913) 719-12-11 </a> </p>
     <form class="form-example">
       <div class="form-example">
         <label for="name">Как к вам обращаться?</label>
@@ -63,9 +77,26 @@
         </div>
         <div class="item"> 
           <h2>JPG</h2>
-          <img src="fpga.jpg" alt="Моё фото" width="200"> 
+          <img src="jpg.jpg" alt="Моё фото" width="200"> 
         </div>
       </div>
+  </section>
+
+  <section id="commercial">
+    <h2>Социальные сети</h2>
+    <div class="containercommercial">
+      <div class="item"> 
+        <h2> VK</h2>
+        <img src="VK.webp" alt="VK" width="200"> 
+        <a href="https://m.vk.ru/">Профиль ВК</a>
+      </div>
+      <div class="item"> 
+        <h2> TG</h2>
+        <img src="TG.webp" alt="TG" width="200"> 
+        <a href="https://web.telegram.org/">Личка ТГ</a>
+      </div>
+    </div>
+
   </section>
 
   <footer>
